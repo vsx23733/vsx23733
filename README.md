@@ -15,7 +15,7 @@ Yo! I'm a Trader, Entrepreneur, and Software Engineer. Based in 🇫🇷 Paris, 
 * 🧠 [Neuro-Marketing Research](https://github.com/vsx23733/neuro-marketing-research): a research project exploring neuro-marketing, how people react to marketing stimuli, with data and machine learning.
 * 🕹️ [Soul Mosaic](https://epsilon-game-studio.itch.io/soul-mosaic): a 3D Metroidvania game I built.
 
-📄 More about me on [my website](https://karl-monarch.bxamz-2576.chatgpt.site)
+📄 More about me on [my website](https://me.monarch-institute.com)
 
 ### ✍️ Dev Quote of the day
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
